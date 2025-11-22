@@ -1,0 +1,13 @@
+Installation & Usage
+
+Install dependencies:
+bash
+npm install
+
+Initialize database:
+bash
+npm run init-db
+
+Start the server:
+bash
+npm run dev
